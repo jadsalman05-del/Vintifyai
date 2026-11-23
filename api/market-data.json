@@ -1,66 +1,66 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "hot": [
     {
-      "brand": "Sergio Tacchini",
-      "title": "90er Tennis Track Jacket",
-      "tip": "Rot-Weiß Colorblocks, S-M Größen",
+      "brand": "Vintage Nike",
+      "title": "90er Technical Track Jackets",
+      "tip": "Nylon, Colorblocking, Swoosh-Details gefragt",
       "id": "h1"
     },
     {
-      "brand": "Carhartt WIP",
-      "title": "Detroit Jacket Vintage",
-      "tip": "Braun/Tan, Workwear Peak November",
+      "brand": "Sergio Tacchini",
+      "title": "Retro Tennis Tracksuits",
+      "tip": "Komplette Sets verkaufen schneller als einzeln",
       "id": "h2"
     },
     {
-      "brand": "Napapijri",
-      "title": "Puffer Jacket 90s",
-      "tip": "Nylon glänzend, Winter-Vorbereitung",
+      "brand": "Carhartt WIP",
+      "title": "Detroit Jackets & Workwear",
+      "tip": "Braun, Khaki – Winter-Workwear boomt jetzt",
       "id": "h3"
     },
     {
-      "brand": "Umbro",
-      "title": "Fußball Retro Trikot",
-      "tip": "Bundesliga 90er, Sammler-Hype",
+      "brand": "Bundesliga Retro",
+      "title": "90er/2000er Fußball-Trikots",
+      "tip": "Bayern, Dortmund, Schalke – Nostalgie-Peak",
       "id": "h4"
     },
     {
-      "brand": "Stüssy",
-      "title": "Fleece Half-Zip Vintage",
-      "tip": "Cream/Beige, TikTok-Soft-Girl-Core",
+      "brand": "Lacoste Vintage",
+      "title": "Polos & Tracksuits 80er/90er",
+      "tip": "Croc-Logo, Pastell – Old Money Trend",
       "id": "h5"
     }
   ],
   "next": [
     {
-      "brand": "Le Coq Sportif",
-      "title": "80er Tennis Polohemd",
-      "tip": "Preppy Revival, Dezember steigt",
+      "brand": "Napapijri",
+      "title": "Puffer Jackets & Gilets",
+      "tip": "Daunenjacken vor Dezember kaufen, später teuer",
       "id": "n1"
     },
     {
-      "brand": "Columbia Vintage",
-      "title": "Fleece Outdoorjacke",
-      "tip": "Nylon Mix, Dezember-Ski-Season-Vorbereitung",
+      "brand": "Timberland",
+      "title": "Vintage Boots & Hiking Gear",
+      "tip": "Winter-Wandern Trend – Anfrage steigt exponentiell",
       "id": "n2"
     },
     {
-      "brand": "Fila",
-      "title": "90s Logo Windbreaker",
-      "tip": "Y2K-Wave wächst, Größen XS-S",
+      "brand": "Stüssy",
+      "title": "Vintage Caps & Fleeces",
+      "tip": "90er Streetwear – Gen-Z Collecting erwacht",
       "id": "n3"
     },
     {
-      "brand": "Paul & Shark",
-      "title": "Wool-Blend Cardigan",
-      "tip": "Old-Money-Trend, Weihnachtsfeier-Demand",
+      "brand": "Barbour",
+      "title": "Quilted Jackets & Tartan",
+      "tip": "British Heritage – Dezember-Party-Season boomt",
       "id": "n4"
     },
     {
-      "brand": "New Balance",
-      "title": "90s Vintage Sneaker",
-      "tip": "574/990er, Holiday-Shopping-Saison",
+      "brand": "Le Coq Sportif",
+      "title": "Retro Football Kits & Polos",
+      "tip": "EM-Vorbereitung 2027 – Sportswear-Nostalgie steigt",
       "id": "n5"
     }
   ]
