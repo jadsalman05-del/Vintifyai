@@ -1,66 +1,66 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "hot": [
     {
-      "brand": "Vintage Nike",
-      "title": "90er Technical Track Jackets",
-      "tip": "Nylon, Colorblocking, Swoosh-Details gefragt",
+      "brand": "Sergio Tacchini",
+      "title": "Vintage Trainingsanzug 90er",
+      "tip": "Tennis-Aesthetic, Pastell, XS-M bevorzugt",
       "id": "h1"
     },
     {
-      "brand": "Sergio Tacchini",
-      "title": "Retro Tennis Tracksuits",
-      "tip": "Komplette Sets verkaufen schneller als einzeln",
+      "brand": "Carhartt WIP",
+      "title": "Detroit Jacke Cordura",
+      "tip": "Workwear-Hype, braun/khaki, unisex gefragt",
       "id": "h2"
     },
     {
-      "brand": "Carhartt WIP",
-      "title": "Detroit Jackets & Workwear",
-      "tip": "Braun, Khaki – Winter-Workwear boomt jetzt",
+      "brand": "Bundesliga Retro Trikots",
+      "title": "90er/2000er Champions League",
+      "tip": "BVB, Bayern, Hamburg, getragene Authentizität",
       "id": "h3"
     },
     {
-      "brand": "Bundesliga Retro",
-      "title": "90er/2000er Fußball-Trikots",
-      "tip": "Bayern, Dortmund, Schalke – Nostalgie-Peak",
+      "brand": "Napapijri",
+      "title": "Puffer Jacke Nylon Vintage",
+      "tip": "90er Logo, Rot/Blau, Skiwear-Trend aktuell",
       "id": "h4"
     },
     {
-      "brand": "Lacoste Vintage",
-      "title": "Polos & Tracksuits 80er/90er",
-      "tip": "Croc-Logo, Pastell – Old Money Trend",
+      "brand": "Le Coq Sportif",
+      "title": "Polo Shirt Vintage Mesh",
+      "tip": "Sportswear meets Luxury, Gr. S-M rasant",
       "id": "h5"
     }
   ],
   "next": [
     {
-      "brand": "Napapijri",
-      "title": "Puffer Jackets & Gilets",
-      "tip": "Daunenjacken vor Dezember kaufen, später teuer",
+      "brand": "Fila",
+      "title": "Windbreaker Nylon Vintage",
+      "tip": "90s Revival kommend, günstig kaufen jetzt",
       "id": "n1"
     },
     {
-      "brand": "Timberland",
-      "title": "Vintage Boots & Hiking Gear",
-      "tip": "Winter-Wandern Trend – Anfrage steigt exponentiell",
+      "brand": "Polo Sport Ralph Lauren",
+      "title": "Fleece Pullover gestrickt",
+      "tip": "Winter steigt, Old Money Aesthetic wächst",
       "id": "n2"
     },
     {
-      "brand": "Stüssy",
-      "title": "Vintage Caps & Fleeces",
-      "tip": "90er Streetwear – Gen-Z Collecting erwacht",
+      "brand": "Columbia",
+      "title": "Soft Shell Jacke Vintage",
+      "tip": "Outdoor-Trend Q4, Dezember-Peak erwartet",
       "id": "n3"
     },
     {
-      "brand": "Barbour",
-      "title": "Quilted Jackets & Tartan",
-      "tip": "British Heritage – Dezember-Party-Season boomt",
+      "brand": "Kappa",
+      "title": "Trainingsanzug 2000er Nylon",
+      "tip": "Grandpa Sportswear, Dezember viral nach TikTok",
       "id": "n4"
     },
     {
-      "brand": "Le Coq Sportif",
-      "title": "Retro Football Kits & Polos",
-      "tip": "EM-Vorbereitung 2027 – Sportswear-Nostalgie steigt",
+      "brand": "Timberland",
+      "title": "Fleece Boots Vintage 90s",
+      "tip": "Winter-Must, Black Friday Konkurrenz ausweichen",
       "id": "n5"
     }
   ]
